@@ -1,0 +1,13 @@
+{
+  "id": "intro",
+  "background": "#0a0a2e",
+  "lines": [
+    { "speaker": "NARRATOR", "text": "In a world where rewards hide behind every screen...", "color": "#aaaaff" },
+    { "speaker": "NARRATOR", "text": "One ninja dared to claim them all.", "color": "#aaaaff" },
+    { "speaker": "KASH", "text": "They call me Kash. I seek the path of the KashKick.", "color": "#00ff88" },
+    { "speaker": "KASH", "text": "Sign up. Complete offers. Earn real rewards.", "color": "#00ff88" },
+    { "speaker": "NARRATOR", "text": "But the road is guarded by bosses who fear your earnings...", "color": "#aaaaff" },
+    { "speaker": "KASH", "text": "Then I'll cut through every one of them.", "color": "#00ff88" },
+    { "speaker": "NARRATOR", "text": "Chapter 1: THE SIGN-UP DOJO", "color": "#ffcc00" }
+  ]
+}

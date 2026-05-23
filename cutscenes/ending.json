@@ -1,0 +1,14 @@
+{
+  "id": "ending",
+  "background": "#0a0a2e",
+  "lines": [
+    { "speaker": "THE PAYWALL", "text": "IMPOSSIBLE! I was supposed to be unbreakable!", "color": "#ff2222" },
+    { "speaker": "KASH", "text": "Nothing stops a ninja who knows the path to free money.", "color": "#00ff88" },
+    { "speaker": "THE PAYWALL", "text": "You... you actually cashed out...", "color": "#ff2222" },
+    { "speaker": "KASH", "text": "KashKick made it easy. Sign up. Play games. Complete offers. Get paid.", "color": "#00ff88" },
+    { "speaker": "NARRATOR", "text": "And so Kash proved that anyone can earn rewards.", "color": "#aaaaff" },
+    { "speaker": "NARRATOR", "text": "The secret? Just start. KashKick.com", "color": "#ffcc00" },
+    { "speaker": "NARRATOR", "text": "CONGRATULATIONS! YOU BEAT KASHGAIDEN!", "color": "#00ffff" },
+    { "speaker": "NARRATOR", "text": "Now go earn some REAL cash at KashKick.com!", "color": "#ffcc00" }
+  ]
+}

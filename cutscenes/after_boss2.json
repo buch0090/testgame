@@ -1,0 +1,13 @@
+{
+  "id": "after_boss2",
+  "background": "#0a1a0a",
+  "lines": [
+    { "speaker": "CAPTAIN CASHBACK", "text": "No one has ever survived my Cashback Barrage...", "color": "#ff6666" },
+    { "speaker": "KASH", "text": "I've completed harder offers than you.", "color": "#00ff88" },
+    { "speaker": "CAPTAIN CASHBACK", "text": "The Paywall awaits you at the summit. You'll never cash out!", "color": "#ff6666" },
+    { "speaker": "KASH", "text": "Wrong. KashKick pays out via PayPal, gift cards, or direct deposit.", "color": "#00ff88" },
+    { "speaker": "NARRATOR", "text": "TIP: KashKick has no hidden fees. Cash out when you're ready!", "color": "#ffcc00" },
+    { "speaker": "NARRATOR", "text": "Stack multiple offers to maximize your earnings.", "color": "#ffcc00" },
+    { "speaker": "NARRATOR", "text": "Chapter 3: PAYOUT PEAK", "color": "#ffcc00" }
+  ]
+}

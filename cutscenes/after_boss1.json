@@ -1,0 +1,14 @@
+{
+  "id": "after_boss1",
+  "background": "#1a0a0a",
+  "lines": [
+    { "speaker": "SENSEI SIGNUP", "text": "Impossible... you defeated me...", "color": "#ff6666" },
+    { "speaker": "KASH", "text": "Your tricks can't stop someone who knows the basics.", "color": "#00ff88" },
+    { "speaker": "SENSEI SIGNUP", "text": "Signing up was just the beginning, fool!", "color": "#ff6666" },
+    { "speaker": "KASH", "text": "I know. KashKick has surveys, games, and offers waiting.", "color": "#00ff88" },
+    { "speaker": "KASH", "text": "Every completed offer is cash in my pocket.", "color": "#00ff88" },
+    { "speaker": "NARRATOR", "text": "TIP: On KashKick, browse available offers after signing up.", "color": "#ffcc00" },
+    { "speaker": "NARRATOR", "text": "Each one shows exactly how much you'll earn!", "color": "#ffcc00" },
+    { "speaker": "NARRATOR", "text": "Chapter 2: THE OFFER GAUNTLET", "color": "#ffcc00" }
+  ]
+}
